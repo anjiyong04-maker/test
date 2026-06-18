@@ -1,0 +1,6 @@
+{
+  "name": "Edu-Next AI Landing Page Studio",
+  "description": "An interactive landing page and prompt generator for Edu-Next AI, a modern AI EdTech solution focusing on adaptive learning and teacher empowerment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
